@@ -1,0 +1,14 @@
+# Ignore model weights and LoRA adapters (privacy + file size)
+*.safetensors
+*.ckpt
+*.pt
+*.pth
+*.bin
+
+# Ignore personal training photos folder
+my_photos/
+my_lora_output/
+
+# Ignore Python & Jupyter cache files
+__pycache__/
+.ipynb_checkpoints/
